@@ -1,0 +1,164 @@
+{
+  "package": "OMNISTOCK_ENGINEERING_REPAIR_PACK",
+  "version": "2.0.0",
+  "target_repository": "makadyy/reinforcement-learning-project",
+  "target_branch": "omnistock",
+  "canonical_layout": {
+    "id": "default_16x16_v1",
+    "dimensions": [
+      16,
+      16
+    ],
+    "state_encoder": "se-1.2",
+    "theoretical_state_space": 13436928
+  },
+  "planner_baseline_removal": {
+    "status": "removed from active runtime metrics, training outputs, report API/UI, overlays, commentary, and active docs",
+    "remaining_internal_helper": "grid_distance_map is retained only for static connectivity, deadline construction and potential-based reward shaping; it is not exposed as a planner, baseline or comparator"
+  },
+  "protected_files": [
+    "frontend/src/three/RobotModel.tsx",
+    "robot drive/cargo/pickup/delivery animation mechanics"
+  ],
+  "validation": {
+    "python_compile": "pass: PATCHES/*.py and TESTS/*.py",
+    "patch_order_regressions": "10 passed",
+    "layout_invariants": "pass: 16x16, 72 shelves, 184 free cells, 136 blockable cells, 8 stations, 3 patrols, connected",
+    "scheduler_typescript": "pass: strict TypeScript compile of packaged prefs.ts and scheduler.ts",
+    "scheduler_runtime": "pass: All/Key/Critical/Off, automatic greeting suppression, live changes, serial playback, critical interruption, microphone suspension, direct replies",
+    "windows_powershell_installer": "not run: PowerShell is unavailable in this build environment",
+    "full_backend_and_frontend_build": "not run against the user checkout; local project checkout was not mounted in this environment",
+    "physical_microphone_and_visual_qa": "requires running the installer on the Windows checkout and validating at 1600x900 with actual audio hardware"
+  },
+  "known_incomplete_academic_work": [
+    "MFCC + GMM-HMM voice recognition and trained evaluation pipeline",
+    "independent cooperative multi-agent learners and experiment",
+    "paired fixed-policy versus online-RL evaluation and resumable parent-child lineage",
+    "controlled adaptive-environment experiment and validated hysteresis",
+    "learned hierarchical RL using options/SMDP and flat-versus-hierarchical experiment",
+    "fresh multi-seed 16x16 retraining/evaluation",
+    "pixel-level reconstruction and screenshot comparison of all reference screens"
+  ],
+  "files": [
+    {
+      "path": "IMPLEMENTATION_STATUS.md",
+      "size_bytes": 7543,
+      "sha256": "686c0d44b8908101e50b8954a632147e6c29585be106a8504da011cc5dc9a44f"
+    },
+    {
+      "path": "INSTALL_OMNISTOCK_REPAIR.ps1",
+      "size_bytes": 13501,
+      "sha256": "161be6fa10d256f9fd8e79d8e58563f5def90e62842d92cf05b1b5544dba2a50"
+    },
+    {
+      "path": "LOCAL_VALIDATION_GUIDE.md",
+      "size_bytes": 3848,
+      "sha256": "f4ac2f90ba1e47c86646197cf8a47628140958f0d00a212dfcf4f2d23e31206b"
+    },
+    {
+      "path": "MASTER_ENGINEERING_DIRECTIVE.md",
+      "size_bytes": 24298,
+      "sha256": "88cfb477e7c5f39cf80b0ad9587f7a254a83b7b6cba39e373241c9d98e0aa214"
+    },
+    {
+      "path": "OMNISTOCK_VISUAL_IMPLEMENTATION_PACK/00_full_design_board.png",
+      "size_bytes": 2292788,
+      "sha256": "5dcda2131f9c1c11ca31b0d5e6ed79cbcf6be6e4980d18b9650009349d50ddd4"
+    },
+    {
+      "path": "OMNISTOCK_VISUAL_IMPLEMENTATION_PACK/01_dashboard_overview.png",
+      "size_bytes": 638566,
+      "sha256": "6761d2c9ab820b5b59bc8261c14f60df8c90fb1b32da8f2f53d102b41f074026"
+    },
+    {
+      "path": "OMNISTOCK_VISUAL_IMPLEMENTATION_PACK/02_simulation_3d.png",
+      "size_bytes": 677740,
+      "sha256": "239d1ff4b517fc44232b623605107c49a237c536d72deacc41b292a80903097e"
+    },
+    {
+      "path": "OMNISTOCK_VISUAL_IMPLEMENTATION_PACK/03_simulation_2d.png",
+      "size_bytes": 382527,
+      "sha256": "32935c5327e2998b3f4214dfece03e7792eac031470f88c3845f410386beb51b"
+    },
+    {
+      "path": "OMNISTOCK_VISUAL_IMPLEMENTATION_PACK/04_omni_voice_assistant.png",
+      "size_bytes": 487647,
+      "sha256": "6a47b1a401709e7b5e065c7cdbfb93400211c00a9c439d5aded33d944d4f4e79"
+    },
+    {
+      "path": "OMNISTOCK_VISUAL_IMPLEMENTATION_PACK/05_training_analytics.png",
+      "size_bytes": 224730,
+      "sha256": "df2ebacf54816dfb322c1e8bd3f89cd5358944b4a3aa0187c7f3a30cf8613522"
+    },
+    {
+      "path": "OMNISTOCK_VISUAL_IMPLEMENTATION_PACK/06_robot_model_visual_PRESERVE_ONLY.png",
+      "size_bytes": 330748,
+      "sha256": "9309a02b3e7f087c5db3942f7925d75425da0c1859931463d28e316b5ee91369"
+    },
+    {
+      "path": "PATCHES/apply_post_patches.py",
+      "size_bytes": 84926,
+      "sha256": "71f0fca8d7ec64e1e9084f6f73828305c20a06b022a98c30a431cd544b3641c3"
+    },
+    {
+      "path": "PATCHES/apply_project_patches.py",
+      "size_bytes": 19127,
+      "sha256": "31ef75301b26ba50fd58182b0d72f94a529e340bcef8014cad44198e2451381c"
+    },
+    {
+      "path": "PATCHES/layout_16x16.py",
+      "size_bytes": 4237,
+      "sha256": "b47e60cbda402341e3a2de5780a1d387ba669502566050d9054ed9030c37eaf6"
+    },
+    {
+      "path": "PATCHES/prefs.ts",
+      "size_bytes": 1865,
+      "sha256": "c3c22379c4ed7e4800ea197472fcde96ebd26680d097d83d3aa88d275b2b3f16"
+    },
+    {
+      "path": "PATCHES/scheduler.ts",
+      "size_bytes": 8202,
+      "sha256": "6838c9ba5ffba9b45687dd5ccb5d031f56dc9704fc29f54719e7bbf3f65f3487"
+    },
+    {
+      "path": "PATCHES/tts.ts",
+      "size_bytes": 2091,
+      "sha256": "fae60deda20a300300bc602ad0c3cc082036e9537941d1fdf9d32dfc038a49bb"
+    },
+    {
+      "path": "README_ACTIVE.md",
+      "size_bytes": 1429,
+      "sha256": "e918e58bbafa35392a4d4baa7ece33c2fd046a02f999d31e14fef17dadd395c7"
+    },
+    {
+      "path": "README_AR.md",
+      "size_bytes": 6802,
+      "sha256": "cd1741ce9a6f3b32b8d2568aee8e79fe42b130402b0f9f038ae21918ecc04900"
+    },
+    {
+      "path": "ROLLBACK_OMNISTOCK_REPAIR.ps1",
+      "size_bytes": 4125,
+      "sha256": "76e2228cba23cb6e8dd7a49ed70defea1683f689d46b3355a0300065e4fe19e4"
+    },
+    {
+      "path": "TESTS/test_omnistock_16x16.py",
+      "size_bytes": 14459,
+      "sha256": "e086e1442ede063c200bb600246161cd12bf99be53f6865b17c5e4e853f7edba"
+    },
+    {
+      "path": "TESTS/test_patch_order.py",
+      "size_bytes": 21790,
+      "sha256": "f089dbf65caaad80925e8a442d747754b858f952c7dae4b27ad12209eacc1089"
+    },
+    {
+      "path": "TESTS/test_scheduler_runtime.cjs",
+      "size_bytes": 5997,
+      "sha256": "0465b142d311c44cacb52766549294e975d3d527545460a7f00da2563b3bd6b2"
+    },
+    {
+      "path": "VERIFICATION_PLAN.md",
+      "size_bytes": 3945,
+      "sha256": "03c9e11af8f05b7169f50ea2cb6dc3c4d2365ca0ce7c617a5e9908419919ff54"
+    }
+  ]
+}
